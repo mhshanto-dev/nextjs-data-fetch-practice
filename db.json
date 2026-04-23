@@ -1,0 +1,152 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Noise-Cancelling Headphones",
+      "category": "Electronics",
+      "price": 79.99,
+      "stock": 45,
+      "rating": 4.5,
+      "image": "https://placehold.co/300x300?text=Headphones",
+      "description": "Over-ear headphones with active noise cancellation and 30-hour battery life."
+    },
+    {
+      "id": 2,
+      "name": "Ergonomic Office Chair",
+      "category": "Furniture",
+      "price": 249.99,
+      "stock": 12,
+      "rating": 4.7,
+      "image": "https://placehold.co/300x300?text=Chair",
+      "description": "Adjustable lumbar support chair designed for long working hours."
+    },
+    {
+      "id": 3,
+      "name": "Stainless Steel Water Bottle",
+      "category": "Kitchen",
+      "price": 24.99,
+      "stock": 200,
+      "rating": 4.3,
+      "image": "https://placehold.co/300x300?text=Bottle",
+      "description": "Double-walled 32oz bottle that keeps drinks cold for 24 hours or hot for 12 hours."
+    },
+    {
+      "id": 4,
+      "name": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 109.99,
+      "stock": 60,
+      "rating": 4.6,
+      "image": "https://placehold.co/300x300?text=Keyboard",
+      "description": "Tenkeyless RGB mechanical keyboard with Cherry MX Brown switches."
+    },
+    {
+      "id": 5,
+      "name": "Yoga Mat",
+      "category": "Sports",
+      "price": 34.99,
+      "stock": 150,
+      "rating": 4.4,
+      "image": "https://placehold.co/300x300?text=Yoga+Mat",
+      "description": "Non-slip 6mm thick eco-friendly mat with carrying strap, ideal for all yoga styles."
+    }
+  ],
+  "books": [
+  {
+    "id": 1,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt & David Thomas",
+    "genre" : "Technology",
+    "price": 49.99,
+    "rating": 4.8,
+    "pages": 352,
+    "published": "1999-10-20",
+    "cover": "https://placehold.co/200x300?text=Pragmatic+Programmer",
+    "description": "A guide to software craftsmanship covering best practices and career tips for developers."
+  },
+  {
+    "id": 2,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "Self-Help",
+    "price": 16.99,
+    "rating": 4.9,
+    "pages": 320,
+    "published": "2018-10-16",
+    "cover": "https://placehold.co/200x300?text=Atomic+Habits",
+    "description": "A proven framework for building good habits and breaking bad ones through small changes."
+  },
+  {
+    "id": 3,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "Classic Fiction",
+    "price": 10.99,
+    "rating": 4.2,
+    "pages": 180,
+    "published": "1925-04-10",
+    "cover": "https://placehold.co/200x300?text=Great+Gatsby",
+    "description": "A story of wealth, obsession, and the American Dream set in the Roaring Twenties."
+  },
+  {
+    "id": 4,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "genre": "Technology",
+    "price": 44.99,
+    "rating": 4.7,
+    "pages": 464,
+    "published": "2008-08-01",
+    "cover": "https://placehold.co/200x300?text=Clean+Code",
+    "description": "A handbook of agile software craftsmanship with principles for writing readable code."
+  },
+  {
+    "id": 5,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre"   : "History",
+    "price": 18.99,
+    "rating": 4.6,
+    "pages": 443,
+    "published": "2011-01-01",
+    "cover": "https://placehold.co/200x300?text=Sapiens",
+    "description": "A brief history of humankind from the Stone Age to the modern era."
+  },
+  {
+    "id": 6,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Classic Fiction",
+    "price": 12.99,
+    "rating": 4.8,
+    "pages": 281,
+    "published": "1960-07-11",
+    "cover": "https://placehold.co/200x300?text=Mockingbird",
+    "description": "A powerful story of racial injustice and moral growth in the American South."
+  },
+  {
+    "id": 7,
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "genre": "Business",
+    "price": 22.99,
+    "rating": 4.4,
+    "pages": 336,
+    "published": "2011-09-13",
+    "cover": "https://placehold.co/200x300?text=Lean+Startup",
+    "description": "A methodology for building successful startups through validated learning and iteration."
+  },
+  {
+    "id": 8,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "Science Fiction",
+    "price": 19.99,
+    "rating": 4.7,
+    "pages": 688,
+    "published": "1965-08-01",
+    "cover": "https://placehold.co/200x300?text=Dune",
+    "description": "An epic tale of politics, religion, and survival on a desert planet rich in a precious resource."
+  }
+]
+}
